@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="page6style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <input type="text" placeholder="Search The Food You Want To Make" id="inp1">
+    <div class="main">
+        <P>More Recipes Coming Soon....</P>
+        <button id="btn2" onclick="window.location.href='page5.htm';">← Prev page</button>
+        <input type="text" placeholder="Recommend Your Favourite Foods Here!" id="recommend">
+        <button id="publishb">Publish</button>
+        <p id="message" style="position:absolute; top:320px; left:70px; font-size:26px; color:rgb(201, 15, 15); font-weight: 800;"></p>
+    </div>
+</body>
+<script>
+    document.getElementById("publishb").onclick = () => {
+    const msg = document.getElementById("message");
+    msg.textContent = "Thanks for your recommendation!";
+    const inp = document.getElementById("recommend");
+    inp.value = "";
+}
+</script>
+
+</html>
